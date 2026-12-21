@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER ĐỘNG (AI NEURAL NETWORK & CYBER HUD) -->
-<img src="./assets/cyber-hero.svg" alt="Nguyễn Văn Khánh - Luxury Cyber Neon Header" width="100%" />
+<img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/cyber-hero.svg" alt="Nguyễn Văn Khánh - Luxury Cyber Neon Header" width="100%" />
 
 <br />
 
@@ -23,19 +23,19 @@
 
 <br />
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/neon-divider.svg" alt="divider" width="100%" />
 
 ### ◈ TỔNG QUAN
 
 Xin chào, mình là **Nguyễn Văn Khánh** — sinh viên ngành **Khoa học Máy tính (Khóa '25)** thuộc **Chương trình Cử nhân Tài năng** tại **Trường Đại học Khoa học Tự nhiên, ĐHQG TP.HCM (HCMUS)**. Mình tập trung phát triển chiều sâu ở hai mảng **Lập trình Thi đấu (Competitive Programming)** và **Trí tuệ Nhân tạo (Artificial Intelligence)**, với định hướng theo đuổi nghiên cứu cao học và sự nghiệp kỹ sư AI.
 
 <div align="center">
-  <img src="./assets/cyber-terminal.svg" alt="Hồ sơ kỹ thuật và Trọng tâm nghiên cứu" width="100%" />
+  <img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/cyber-terminal.svg" alt="Hồ sơ kỹ thuật và Trọng tâm nghiên cứu" width="100%" />
 </div>
 
 <br />
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/neon-divider.svg" alt="divider" width="100%" />
 
 ### ◈ CÔNG NGHỆ & HỆ SINH THÁI
 
@@ -59,7 +59,7 @@ Xin chào, mình là **Nguyễn Văn Khánh** — sinh viên ngành **Khoa học
 
 </div>
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/neon-divider.svg" alt="divider" width="100%" />
 
 ### ◈ DỰ ÁN TIÊU BIỂU
 
@@ -83,7 +83,7 @@ Xin chào, mình là **Nguyễn Văn Khánh** — sinh viên ngành **Khoa học
 | **Computer_Internet_web** | `JavaScript` | Nền tảng luyện thi trắc nghiệm môn Mạng máy tính — HCMUS | [Mã nguồn](https://github.com/khanhnguyen06112007-dot/Computer_Internet_web) · [Demo trực tiếp ↗](https://computernetwork-black.vercel.app) |
 | **sort_algorithm** | `C++` | Thực hành & triển khai các thuật toán sắp xếp nền tảng bằng C++ | [Mã nguồn](https://github.com/khanhnguyen06112007-dot/sort_algorithm) |
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/neon-divider.svg" alt="divider" width="100%" />
 
 ### ◈ CHỈ SỐ & HOẠT ĐỘNG GITHUB
 
@@ -103,13 +103,13 @@ Xin chào, mình là **Nguyễn Văn Khánh** — sinh viên ngành **Khoa học
 
 </div>
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/neon-divider.svg" alt="divider" width="100%" />
 
 ### ◈ BẢNG ĐÓNG GÓP
 
 <div align="center">
 
-<img src="./assets/contrib-name.svg" alt="Van Khanh Nguyen - Contribution Pixel Grid" width="100%" />
+<img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/contrib-name.svg" alt="Van Khanh Nguyen - Contribution Pixel Grid" width="100%" />
 
 <br /><br />
 
@@ -121,7 +121,7 @@ Xin chào, mình là **Nguyễn Văn Khánh** — sinh viên ngành **Khoa học
 
 </div>
 
-<img src="./assets/neon-divider.svg" alt="divider" width="100%" />
+<img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/neon-divider.svg" alt="divider" width="100%" />
 
 ### ◈ KẾT NỐI
 
@@ -145,5 +145,5 @@ Xin chào, mình là **Nguyễn Văn Khánh** — sinh viên ngành **Khoa học
 
 <!-- FOOTER SÓNG SYNTHWAVE NEON ĐỘNG -->
 <div align="center">
-  <img src="./assets/cyber-footer.svg" alt="Cyber Neon Footer" width="100%" />
+  <img src="https://raw.githubusercontent.com/khanhnguyen06112007-dot/khanhnguyen06112007-dot/main/assets/cyber-footer.svg" alt="Cyber Neon Footer" width="100%" />
 </div>

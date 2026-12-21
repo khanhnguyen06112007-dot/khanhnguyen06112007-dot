@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="1000" height="268" role="img" aria-label="Hồ sơ kỹ thuật và Trọng tâm nghiên cứu">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16" />
+      <stop offset="60%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#120A24" />
+    </linearGradient>
+
+    <linearGradient id="topEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="35%" stop-color="#00F5D4" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#9B5DE5" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#F15BB5" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00BBF9" />
+      <stop offset="100%" stop-color="#00F5D4" />
+    </linearGradient>
+
+    <linearGradient id="barViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6A00F4" />
+      <stop offset="100%" stop-color="#9B5DE5" />
+    </linearGradient>
+
+    <linearGradient id="barMagenta" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9B5DE5" />
+      <stop offset="100%" stop-color="#F15BB5" />
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="leftClip">
+      <rect x="8" y="8" width="560" height="252" rx="14" />
+    </clipPath>
+    <clipPath id="rightClip">
+      <rect x="584" y="8" width="408" height="252" rx="14" />
+    </clipPath>
+    <clipPath id="barClip1">
+      <rect x="618" y="103" width="340" height="4.5" rx="2.25" />
+    </clipPath>
+    <clipPath id="barClip2">
+      <rect x="618" y="171" width="340" height="4.5" rx="2.25" />
+    </clipPath>
+    <clipPath id="barClip3">
+      <rect x="618" y="239" width="340" height="4.5" rx="2.25" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 13px;
+    }
+    .hdr {
+      font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+    }
+    .mod-title {
+      font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+    }
+    .mod-sub {
+      font-family: 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, Roboto, sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+    }
+    .badge {
+      font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+    }
+    .blink {
+      animation: blinkAnim 1s steps(1, end) infinite;
+    }
+    @keyframes blinkAnim {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse {
+      animation: pulseAnim 2.2s ease-in-out infinite;
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+  </style>
+
+  <!-- ================= LEFT PANEL: PROFILE TERMINAL ================= -->
+  <g clip-path="url(#leftClip)">
+    <rect x="8" y="8" width="560" height="252" fill="url(#panelBg)" />
+    <rect x="8" y="8" width="560" height="36" fill="#0E1528" fill-opacity="0.95" />
+    <line x1="8" y1="44" x2="568" y2="44" stroke="#6A00F4" stroke-opacity="0.52" stroke-width="1" />
+    <rect x="8" y="8" width="560" height="2" fill="url(#topEdge)" />
+  </g>
+  <rect x="8" y="8" width="560" height="252" rx="14" fill="none" stroke="#6A00F4" stroke-opacity="0.62" stroke-width="1.3" />
+
+  <!-- Terminal Header Controls -->
+  <circle cx="30" cy="26" r="5" fill="#F15BB5" />
+  <circle cx="47" cy="26" r="5" fill="#9B5DE5" />
+  <circle cx="64" cy="26" r="5" fill="#00F5D4" />
+  <text class="hdr" x="288" y="30" text-anchor="middle" fill="#CBD5E1">khanh@hcmus:~/profile.py</text>
+  <text class="badge" x="548" y="30" text-anchor="end" fill="#00F5D4">PY 3.12</text>
+
+  <!-- Python Profile Code (aligned columns for razor-sharp visual rhythm) -->
+  <g class="mono">
+    <text x="30" y="70">
+      <tspan fill="#9B5DE5">profile</tspan>
+      <tspan fill="#E6EDF3"> = {</tspan>
+    </text>
+
+    <text x="50" y="95" fill="#00BBF9">"ho_ten"</text>
+    <text x="166" y="95" fill="#8B949E">:</text>
+    <text x="182" y="95" fill="#00F5D4">"Nguyễn Văn Khánh"<tspan fill="#8B949E">,</tspan></text>
+
+    <text x="50" y="120" fill="#00BBF9">"truong"</text>
+    <text x="166" y="120" fill="#8B949E">:</text>
+    <text x="182" y="120" fill="#00F5D4">"ĐH Khoa học Tự nhiên (HCMUS)"<tspan fill="#8B949E">,</tspan></text>
+
+    <text x="50" y="145" fill="#00BBF9">"chuong_trinh"</text>
+    <text x="166" y="145" fill="#8B949E">:</text>
+    <text x="182" y="145" fill="#00F5D4">"Cử nhân Tài năng CS · Khóa '25"<tspan fill="#8B949E">,</tspan></text>
+
+    <text x="50" y="170" fill="#00BBF9">"trong_tam"</text>
+    <text x="166" y="170" fill="#8B949E">:</text>
+    <text x="182" y="170" fill="#E6EDF3">[<tspan fill="#F15BB5">"Competitive Programming"</tspan>, <tspan fill="#F15BB5">"AI"</tspan>]<tspan fill="#8B949E">,</tspan></text>
+
+    <text x="50" y="195" fill="#00BBF9">"huong_di"</text>
+    <text x="166" y="195" fill="#8B949E">:</text>
+    <text x="182" y="195" fill="#E6EDF3">[<tspan fill="#F15BB5">"Deep Learning"</tspan>, <tspan fill="#F15BB5">"Agentic AI"</tspan>]<tspan fill="#8B949E">,</tspan></text>
+
+    <text x="50" y="220" fill="#00BBF9">"muc_tieu"</text>
+    <text x="166" y="220" fill="#8B949E">:</text>
+    <text x="182" y="220" fill="#00F5D4">"Nghiên cứu Cao học &amp; Kỹ sư AI"</text>
+
+    <text x="30" y="244">
+      <tspan fill="#E6EDF3">}   </tspan>
+      <tspan fill="#F15BB5">$</tspan>
+      <tspan fill="#8B949E"> _</tspan>
+      <tspan class="blink" fill="#00F5D4">█</tspan>
+    </text>
+  </g>
+
+  <!-- ================= RIGHT PANEL: CORE FOCUS TELEMETRY ================= -->
+  <g clip-path="url(#rightClip)">
+    <rect x="584" y="8" width="408" height="252" fill="url(#panelBg)" />
+    <rect x="584" y="8" width="408" height="36" fill="#0E1528" fill-opacity="0.95" />
+    <line x1="584" y1="44" x2="992" y2="44" stroke="#6A00F4" stroke-opacity="0.52" stroke-width="1" />
+    <rect x="584" y="8" width="408" height="2" fill="url(#topEdge)" />
+  </g>
+  <rect x="584" y="8" width="408" height="252" rx="14" fill="none" stroke="#6A00F4" stroke-opacity="0.62" stroke-width="1.3" />
+
+  <!-- Right Panel Header + Rotating Cyber Radar -->
+  <text class="hdr" x="604" y="30" fill="#CBD5E1">CORE FOCUS // TELEMETRY</text>
+  <g transform="translate(962, 26)">
+    <circle r="10.5" fill="none" stroke="#00F5D4" stroke-opacity="0.32" stroke-width="1" />
+    <circle r="6" fill="none" stroke="#9B5DE5" stroke-opacity="0.45" stroke-width="0.9" stroke-dasharray="3 2" />
+    <g>
+      <line x1="0" y1="0" x2="10" y2="0" stroke="#00F5D4" stroke-width="1.4" stroke-linecap="round" filter="url(#glow)" />
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.2s" repeatCount="indefinite" />
+    </g>
+    <circle r="1.8" fill="#F15BB5" />
+  </g>
+
+  <!-- Module 1: Competitive Programming -->
+  <rect x="602" y="56" width="372" height="58" rx="10" fill="#0D1426" fill-opacity="0.88" stroke="#00F5D4" stroke-opacity="0.32" stroke-width="1" />
+  <text class="mod-title" x="618" y="77" fill="#00F5D4">COMPETITIVE PROGRAMMING</text>
+  <text class="badge pulse" x="958" y="77" text-anchor="end" fill="#00F5D4">[ CORE ]</text>
+  <text class="mod-sub" x="618" y="94" fill="#94A3B8">C++ · Thuật toán &amp; Cấu trúc dữ liệu</text>
+  <rect x="618" y="103" width="340" height="4.5" rx="2.25" fill="#1E293B" />
+  <g clip-path="url(#barClip1)">
+    <rect x="618" y="103" width="340" height="4.5" fill="url(#barCyan)" />
+    <rect x="518" y="103" width="90" height="4.5" fill="url(#shimmer)">
+      <animate attributeName="x" from="518" to="970" dur="2.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Module 2: Deep Learning & AI -->
+  <rect x="602" y="124" width="372" height="58" rx="10" fill="#0D1426" fill-opacity="0.88" stroke="#9B5DE5" stroke-opacity="0.38" stroke-width="1" />
+  <text class="mod-title" x="618" y="145" fill="#C084FC">DEEP LEARNING &amp; AI</text>
+  <text class="badge pulse" x="958" y="145" text-anchor="end" fill="#9B5DE5">[ ACTIVE ]</text>
+  <text class="mod-sub" x="618" y="162" fill="#94A3B8">Python · PyTorch · TensorFlow</text>
+  <rect x="618" y="171" width="340" height="4.5" rx="2.25" fill="#1E293B" />
+  <g clip-path="url(#barClip2)">
+    <rect x="618" y="171" width="340" height="4.5" fill="url(#barViolet)" />
+    <rect x="518" y="171" width="90" height="4.5" fill="url(#shimmer)">
+      <animate attributeName="x" from="518" to="970" dur="3.1s" begin="0.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Module 3: Agentic AI & Systems -->
+  <rect x="602" y="192" width="372" height="58" rx="10" fill="#0D1426" fill-opacity="0.88" stroke="#F15BB5" stroke-opacity="0.35" stroke-width="1" />
+  <text class="mod-title" x="618" y="213" fill="#F472B6">AGENTIC AI &amp; SYSTEMS</text>
+  <text class="badge pulse" x="958" y="213" text-anchor="end" fill="#F15BB5">[ RESEARCH ]</text>
+  <text class="mod-sub" x="618" y="230" fill="#94A3B8">LangChain · LLM Agents · JavaScript</text>
+  <rect x="618" y="239" width="340" height="4.5" rx="2.25" fill="#1E293B" />
+  <g clip-path="url(#barClip3)">
+    <rect x="618" y="239" width="340" height="4.5" fill="url(#barMagenta)" />
+    <rect x="518" y="239" width="90" height="4.5" fill="url(#shimmer)">
+      <animate attributeName="x" from="518" to="970" dur="3.4s" begin="1.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>

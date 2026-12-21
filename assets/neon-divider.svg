@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="img" aria-label="Cyber Neon Laser Divider">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6A00F4" stop-opacity="0" />
+      <stop offset="20%" stop-color="#6A00F4" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="1" />
+      <stop offset="80%" stop-color="#F15BB5" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#F15BB5" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="1" />
+      <stop offset="85%" stop-color="#F15BB5" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#F15BB5" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="beamGlow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="lineClip">
+      <rect x="20" y="0" width="960" height="24" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .diamond {
+      animation: diamondPulse 2.2s ease-in-out infinite;
+      transform-origin: 500px 12px;
+    }
+    @keyframes diamondPulse {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.28); opacity: 1; }
+    }
+  </style>
+
+  <!-- Base neon line -->
+  <rect x="20" y="11" width="960" height="2" rx="1" fill="url(#lineGrad)" opacity="0.65" />
+
+  <!-- Sliding energy pulse -->
+  <g clip-path="url(#lineClip)" filter="url(#beamGlow)">
+    <rect x="-180" y="10" width="180" height="4" rx="2" fill="url(#pulseBeam)">
+      <animate attributeName="x" from="-180" to="1020" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Flanking cyber ticks -->
+  <g stroke="#9B5DE5" stroke-width="1.2" opacity="0.65">
+    <line x1="472" y1="8" x2="472" y2="16" />
+    <line x1="480" y1="9.5" x2="480" y2="14.5" />
+    <line x1="520" y1="9.5" x2="520" y2="14.5" />
+    <line x1="528" y1="8" x2="528" y2="16" />
+  </g>
+
+  <!-- Center glowing diamond -->
+  <g class="diamond" filter="url(#beamGlow)">
+    <polygon points="500,5 507,12 500,19 493,12" fill="#0D1117" stroke="#00F5D4" stroke-width="1.6" />
+    <circle cx="500" cy="12" r="2" fill="#F15BB5" />
+  </g>
+</svg>
